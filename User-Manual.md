@@ -58,16 +58,3 @@ Similar to input data, output values can be saved to a text file. However, the f
   
 ![Saving the output file](https://github.com/rjantjies/Tactical-Missile-Design/blob/master/Images/Figure%2014%20-%20Saving%20output%20file.png) 
   
-  
-  
-   
-  
-  
-  
-  
-  
-  
- 
-  
-
-  
