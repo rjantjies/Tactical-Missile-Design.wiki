@@ -1,6 +1,6 @@
-# The Matlab Program  
+# Tactical Missile Design (TMD) Program  
 ## Opening the program  
-Tactical missile design (TMD) is a standalone program that can simply be started by double-clicking on the TMD.exe icon. This will open a window titled 'Tactical Missile Design' which should look like the figure displayed below:  
+TMD is a standalone program that can simply be started by double-clicking on the TMD.exe icon. This will open a window titled 'Tactical Missile Design' which should look like the figure displayed below:  
   
 ![Opening the TMD-program](https://github.com/rjantjies/Tactical-Missile-Design/blob/master/Images/Figure%201%20-%20Opening%20the%20program.png)  
   
